@@ -50,7 +50,7 @@ class _RestaurantsViewState extends State<RestaurantsView> {
                 itemBuilder: (context,index){
                   Restaurant selected=widget.restaurants[index];
                   if(isChecked&&selected.type!=RestaurantType.khmer){
-                    return null;
+                    return SizedBox.shrink();
                   }
 
                   return GestureDetector(
